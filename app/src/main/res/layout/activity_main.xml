@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://android.com"
+    xmlns:app="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:columnCount="2"
+    android:rowCount="5"
+    android:orientation="horizontal"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Мой Журнал Настроения"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal"
+        android:orientation="vertical"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📊 Сегодняшняя статистика"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5" android:textColor="#4CAF50" android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Записей" android:textSize="12sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4.2" android:textColor="#2196F3" android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Настроение" android:textSize="12sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="87%" android:textColor="#FF9800" android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Активность" android:textSize="12sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/newEntryButton"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:text="Новая запись"
+        app:cornerRadius="40dp"
+        android:backgroundTint="#4CAF50"
+        android:layout_margin="8dp"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/historyButton"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:text="История"
+        app:cornerRadius="40dp"
+        android:backgroundTint="#2196F3"
+        android:layout_margin="8dp"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/statsButton"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:text="Статистика"
+        app:cornerRadius="40dp"
+        android:backgroundTint="#FF9800"
+        android:layout_margin="8dp"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/settingsButton"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:text="Настройки"
+        app:cornerRadius="40dp"
+        android:backgroundTint="#9C27B0"
+        android:layout_margin="8dp"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        android:padding="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Сегодня:" android:textStyle="bold" android:layout_marginBottom="4dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Записей сегодня: 0" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Среднее настроение: -" />
+    </LinearLayout>
+
+</GridLayout>
